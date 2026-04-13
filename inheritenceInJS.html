@@ -7,6 +7,7 @@
 </head>
 <body>
     <script>
+        //super class is a class that is being inherited from, and the subclass is a class that inherits from the superclass. The subclass can access the properties and methods of the superclass, and can also have its own properties and methods.it is used call the previous or immediate class constructor and methods.
         class person{
             constructor(name){
                 this.name=name;
@@ -18,7 +19,7 @@
 
         class student extends person{
             constructor(name,grade){
-                this.name = name;
+                super(name);
                 this.grade=grade;
             }
             study(){
